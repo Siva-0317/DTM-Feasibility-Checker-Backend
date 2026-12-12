@@ -1,1 +1,16 @@
+# Environment & secrets
 .env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Heavy CAD uploads & generated outputs/caches (keep folder stubs)
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
